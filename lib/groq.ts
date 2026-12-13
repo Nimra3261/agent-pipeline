@@ -17,4 +17,4 @@ export function getGroqClient(): Groq {
 
 // Configurable via env so a future model deprecation doesn't require a code
 // change - check console.groq.com/docs/models for currently supported models.
-export const MODEL = process.env.GROQ_MODEL || "llama-3.3-70b-versatile";
+export const MODEL = process.env.GROQ_MODEL || "openai/gpt-oss-120b";

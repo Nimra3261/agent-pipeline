@@ -57,7 +57,7 @@ showing a final blob.
 - **Next.js 16** (App Router) + **TypeScript** + **Tailwind CSS** — new to this
   portfolio; everything else uses plain React, Laravel, or Streamlit
 - **API routes as the backend** — no separate server, one deployable unit
-- **[Groq](https://console.groq.com)** for inference (`llama-3.3-70b-versatile` by
+- **[Groq](https://console.groq.com)** for inference (`openai/gpt-oss-120b` by
   default) — a free tier with no credit card required, chosen specifically so this
   project has zero ongoing cost to run or demo
 - **Vitest** for tests
